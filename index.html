@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Family Tree of AI Policies</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body>
+<header><h1>The family tree of AI policies</h1>
+<p class="lead">How rules about AI-made contributions spread from one open source repository to the next.</p>
+<div id="totals" class="totals"></div></header>
+<main>
+<section id="tree">
+ <div class="bar">
+  <label>Families <select id="fams"><option value="10">10 largest</option><option value="30" selected>30 largest</option><option value="100">100 largest</option><option value="100000">All</option></select></label>
+  <label>Found in <select id="place"><option value="-1">Any document</option><option value="0">Standalone policy file</option><option value="1">CONTRIBUTING</option><option value="2">PR template</option></select></label>
+  <label>Stars <select id="stars"><option value="0">Any</option><option value="1">1 or more</option><option value="100">100 or more</option><option value="1000">1,000 or more</option></select></label>
+  <label class="grow">Find a repository <input id="q" list="names" placeholder="owner/name" autocomplete="off"><datalist id="names"></datalist></label>
+  <button id="back" hidden>Back to all families</button>
+ </div>
+ <div class="stage"><div class="canvas"><canvas id="c" role="img" aria-label="Radial family tree of AI policies. The table below lists the same families."></canvas><div id="tip" hidden></div>
+  <div class="time"><button id="play" aria-label="Play the spread over time">Play</button><input type="range" id="t" aria-label="Show policies adopted up to this date"><output id="tl"></output><button id="fit">Reset view</button></div></div>
+ <aside id="side"></aside></div>
+ <div id="legend" class="legend"></div>
+ <p class="cap">Each dot is a repository and each line leads back to the policy it came from. The distance from the centre is the adoption date. Larger dots have more stars. Scroll to zoom, drag to move, click a dot to see its ancestry, click a family name to open that family alone.</p>
+</section>
+<section><h2>The starting points</h2><div class="scroll"><table id="ftab"></table></div></section>
+<section><h2>When policies appeared</h2><div id="months"></div><p class="cap">Repositories by month of adoption. The last month is not complete.</p></section>
+<section><h2>Copied or thought through</h2><div class="scroll"><table id="mode"></table></div><p class="cap" id="modecap"></p></section>
+<section><h2>What happens after adoption</h2><div id="after"></div></section>
+<section><h2>Data and limits</h2><div id="notes"></div></section>
+</main><footer id="foot"></footer><script src="app.js"></script></body></html>
