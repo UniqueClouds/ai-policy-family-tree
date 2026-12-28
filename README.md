@@ -14,4 +14,4 @@ Please cite: Yunqi Chen, The family tree of AI policies, University of Californi
 
 The coding scheme is TRACE, from Chen, Zimmermann and Trinkenreich, 2026, https://arxiv.org/abs/2608.03329
 
-The policies belong to their projects. This repository holds counts and links, not their texts. The fonts are Linux Libertine and Linux Biolinum.
+This covers the analysis, the figures and the page. Every policy text belongs to the project that wrote it and stays under that project's license. This repository holds counts and links, not the texts. The fonts are Linux Libertine and Linux Biolinum.
