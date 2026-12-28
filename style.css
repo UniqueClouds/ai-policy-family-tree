@@ -19,3 +19,6 @@ aside{font:15px/1.45 Bio,sans-serif;max-height:min(82vh,860px);overflow:auto;ove
 .cap{color:var(--mut);font-size:16px;max-width:860px}.scroll{overflow-x:auto}table{border-collapse:collapse;font:15px Bio,sans-serif;width:100%}th,td{text-align:right;padding:7px 12px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-weight:400;color:var(--mut)}th:first-child,td:first-child{text-align:left}td.l,th.l{text-align:left;white-space:normal}
 #months svg{width:100%;height:auto;display:block}#after li,#notes li{margin:6px 0;max-width:860px}footer{padding:40px 24px;color:var(--mut);font-size:15px}
 @media(max-width:900px){.stage{grid-template-columns:1fr}h1{font-size:33px}canvas{height:72vh}aside{max-height:none}.totals b{font-size:27px}}
+h3{font-size:20px;margin:28px 0 8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.chart{width:100%;height:auto;display:block;font:13px Bio,sans-serif}.ct{font:700 17px Lib,serif;margin:18px 0 6px}
+main section>div>ul li{margin:6px 0;max-width:860px}footer p{margin:6px 0;max-width:860px}.hint{position:fixed;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 9px;font:14px/1.35 Bio,sans-serif;box-shadow:0 3px 12px #0002;white-space:pre-line;z-index:9}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
